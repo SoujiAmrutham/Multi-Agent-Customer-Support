@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: multi-agent-customer-support
-Version: 1.0.0
-Summary: Multi-agent customer support triage using the OpenAI Agents SDK
-Requires-Python: >=3.10
-Requires-Dist: openai-agents<1.0,>=0.26.2
-Provides-Extra: test
-Requires-Dist: pytest>=8.0; extra == "test"

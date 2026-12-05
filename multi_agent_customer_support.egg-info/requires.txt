@@ -1,4 +1,0 @@
-openai-agents<1.0,>=0.26.2
-
-[test]
-pytest>=8.0
