@@ -69,6 +69,8 @@ Runner trace spans ------> OpenAI Agents SDK tracing dashboard
 
 Implementation details and tradeoffs are in [DESIGN.md](DESIGN.md). A sample trace visualization is in [docs/assets/sample-trace.svg](docs/assets/sample-trace.svg); it is an illustrative view of the expected event sequence, not a captured dashboard screenshot. To capture a live trace, run the app with tracing enabled and open [platform.openai.com/traces](https://platform.openai.com/traces). See [docs/tracing.md](docs/tracing.md) for the steps.
 
+The separate [enterprise architecture review](docs/architecture-review.md) describes a production target for internal support, including human approval gates, managed state, and enterprise risk controls. It explicitly distinguishes that target from this synthetic local demo.
+
 ## Sample interactions
 
 **Billing handoff**
