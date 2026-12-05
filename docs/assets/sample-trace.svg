@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title description">
+  <title id="title">Illustrative customer support trace</title>
+  <desc id="description">An illustrative trace sequence showing input guardrail, router, billing handoff, billing agent tool, output guardrail, and final response.</desc>
+  <rect width="1120" height="680" fill="#0b1020"/>
+  <text x="54" y="58" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Customer Support Triage — sample trace</text>
+  <text x="54" y="88" fill="#aab4ca" font-family="Segoe UI, Arial, sans-serif" font-size="14">Illustrative event sequence · no real customer data · not a dashboard capture</text>
+  <line x1="120" y1="146" x2="120" y2="590" stroke="#39445e" stroke-width="3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <circle cx="120" cy="164" r="13" fill="#61d6a5"/><rect x="162" y="132" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="160" fill="#61d6a5" font-size="12" font-weight="700">GUARDRAIL · INPUT</text><text x="188" y="182" fill="#f3f4f6" font-size="16">Support request accepted</text>
+    <circle cx="120" cy="246" r="13" fill="#65a9ff"/><rect x="162" y="214" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="242" fill="#65a9ff" font-size="12" font-weight="700">AGENT · ROUTER</text><text x="188" y="264" fill="#f3f4f6" font-size="16">Intent classified as billing question</text>
+    <circle cx="120" cy="328" r="13" fill="#c49cff"/><rect x="162" y="296" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="324" fill="#c49cff" font-size="12" font-weight="700">HANDOFF</text><text x="188" y="346" fill="#f3f4f6" font-size="16">Router → Billing Support</text>
+    <circle cx="120" cy="410" r="13" fill="#65a9ff"/><rect x="162" y="378" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="406" fill="#65a9ff" font-size="12" font-weight="700">FUNCTION TOOL</text><text x="188" y="428" fill="#f3f4f6" font-size="16">lookup_billing_record · tool guardrails passed · synthetic result</text>
+    <circle cx="120" cy="492" r="13" fill="#61d6a5"/><rect x="162" y="460" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="488" fill="#61d6a5" font-size="12" font-weight="700">GUARDRAIL · OUTPUT</text><text x="188" y="510" fill="#f3f4f6" font-size="16">Specialist response passed policy checks</text>
+    <circle cx="120" cy="574" r="13" fill="#f2c46d"/><rect x="162" y="542" width="870" height="66" rx="12" fill="#172238" stroke="#31415f"/><text x="188" y="570" fill="#f2c46d" font-size="12" font-weight="700">FINAL RESPONSE</text><text x="188" y="592" fill="#f3f4f6" font-size="16">Customer receives billing explanation; no account action taken</text>
+  </g>
+  <text x="54" y="648" fill="#7f8ba5" font-family="Segoe UI, Arial, sans-serif" font-size="12">Replace with an actual dashboard capture when running against a configured OpenAI project.</text>
+</svg>
